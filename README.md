@@ -1,4 +1,8 @@
+![MorseVibe](docs/banner.svg)
+
 # MorseVibe
+
+[![Android CI](https://github.com/Novtyx/morse-vibe/actions/workflows/android.yml/badge.svg)](https://github.com/Novtyx/morse-vibe/actions/workflows/android.yml)
 
 Android-приложение для построчного чтения текста без взгляда на экран: азбука Морзе
 вибрацией, системные haptic-эффекты и озвучивание через TextToSpeech. Переключение
