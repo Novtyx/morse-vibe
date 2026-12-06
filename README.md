@@ -4,6 +4,8 @@
 
 [![Android CI](https://github.com/Novtyx/morse-vibe/actions/workflows/android.yml/badge.svg)](https://github.com/Novtyx/morse-vibe/actions/workflows/android.yml)
 
+**Скачать APK:** [последний релиз](https://github.com/Novtyx/morse-vibe/releases/latest)
+
 Android-приложение для построчного чтения текста без взгляда на экран: азбука Морзе
 вибрацией, системные haptic-эффекты и озвучивание через TextToSpeech. Переключение
 строк — кнопками громкости, в том числе с заблокированным/погашенным экраном
@@ -62,6 +64,19 @@ app\build\outputs\apk\debug\app-debug.apk
 ```powershell
 adb install -r app\build\outputs\apk\debug\app-debug.apk
 ```
+
+### Подписанный release
+
+Для release нужен свой keystore. Скопируйте `keystore.properties.example` в
+`keystore.properties`, укажите файл и пароли, затем:
+
+```powershell
+.\gradlew.bat assembleRelease
+```
+
+APK появится в `app/build/outputs/apk/release/app-release.apk`.
+`release.keystore` и `keystore.properties` добавлены в `.gitignore` и в
+репозиторий не попадают — храните их отдельно.
 
 ## Настройка
 
