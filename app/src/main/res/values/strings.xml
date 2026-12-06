@@ -1,0 +1,91 @@
+<resources>
+    <string name="app_name">MorseVibe</string>
+    <string name="service_label">MorseVibe: кнопки громкости</string>
+    <string name="accessibility_description">Перехватывает кнопки громкости и воспроизводит строки текста азбукой Морзе вибрацией или озвучивает их. Нужна для работы при погашенном экране.</string>
+
+    <string name="main_title">Морзе вибрацией</string>
+    <string name="main_subtitle">Вставьте текст, разделите его на строки и запустите сессию. Дальше — кнопки громкости и выключенный экран.</string>
+
+    <string name="service_status_on">Спец. возможности: включены</string>
+    <string name="service_status_off">Спец. возможности: выключены</string>
+    <string name="btn_accessibility">Спец. возможности</string>
+    <string name="btn_battery">Экономия батареи</string>
+    <string name="fallback_label">Эксперимент: кнопки при выключенном экране</string>
+    <string name="fallback_hint">Для MIUI. Приложение замечает изменение системной громкости и возвращает её назад. Может не сработать при крайних значениях, возможен звук/панель громкости. Остановка сессии — после включения экрана.</string>
+    <string name="blackout_switch_label">Показывать кнопку «Чёрный экран»</string>
+    <string name="keep_alive_label">Эксперимент: не усыплять приложение</string>
+    <string name="keep_alive_hint">Foreground-служба и wakelock. Может помочь с озвучиванием и кнопками при выключенном экране, но на MIUI не гарантируется. Появится постоянное уведомление. Надёжнее — Always-On Display или «Чёрный экран».</string>
+    <string name="keep_alive_channel">Активная сессия</string>
+    <string name="keep_alive_title">MorseVibe</string>
+    <string name="keep_alive_text">Сессия активна</string>
+
+    <string name="label_text">Текст</string>
+    <string name="hint_text">Вставьте текст сюда…</string>
+    <string name="label_delimiter">Разделитель строк</string>
+    <string name="delimiter_help">Каждый символ из этого поля начинает новую строку. Перевод строки тоже разделяет. Пример: гав$мяв — две строки.</string>
+    <string name="speed_label">Скорость: %1$d мс на точку</string>
+    <string name="line_delay_label">Пауза перед строкой (вибрация): %1$d мс</string>
+    <string name="playback_mode_label">Способ воспроизведения</string>
+    <string name="haptic_mode_buzz">Дребезжание</string>
+    <string name="haptic_mode_tap">Постукивание</string>
+    <string name="haptic_mode_tts">Голос</string>
+    <string name="haptic_type_help">Дребезжание — длинные точки и тире. Постукивание — системный haptic feedback. Голос — озвучивание строк через TextToSpeech.</string>
+    <string name="btn_effect_settings">Настроить эффекты…</string>
+    <string name="haptic_settings_title">Эффекты постукивания</string>
+    <string name="haptic_settings_subtitle">Какой эффект играть для каждого элемента. Нажмите ▶, чтобы услышать.</string>
+    <string name="haptic_settings_note">VE — VibrationEffect, работает всегда. HF — HapticFeedbackConstants, играется через 1px-службу; если эффект недоступен, используется ближайший VE. Действует в режиме «Постукивание».</string>
+    <string name="haptic_row_dot">Точка ·</string>
+    <string name="haptic_row_dash">Тире –</string>
+    <string name="haptic_row_boundary">Граница списка</string>
+    <string name="haptic_row_stop">Остановка</string>
+
+    <string name="effect_click">VE: CLICK</string>
+    <string name="effect_tick">VE: TICK</string>
+    <string name="effect_heavy_click">VE: HEAVY_CLICK</string>
+    <string name="effect_double_click">VE: DOUBLE_CLICK</string>
+    <string name="effect_long_press">HF: LONG_PRESS</string>
+    <string name="effect_virtual_key">HF: VIRTUAL_KEY</string>
+    <string name="effect_keyboard_tap">HF: KEYBOARD_TAP</string>
+    <string name="effect_clock_tick">HF: CLOCK_TICK</string>
+    <string name="effect_context_click">HF: CONTEXT_CLICK</string>
+    <string name="effect_keyboard_release">HF: KEYBOARD_RELEASE</string>
+    <string name="effect_virtual_key_release">HF: VIRTUAL_KEY_RELEASE</string>
+    <string name="effect_text_handle_move">HF: TEXT_HANDLE_MOVE</string>
+    <string name="effect_gesture_start">HF: GESTURE_START</string>
+    <string name="effect_gesture_end">HF: GESTURE_END</string>
+    <string name="effect_confirm">HF: CONFIRM</string>
+    <string name="effect_reject">HF: REJECT</string>
+    <string name="effect_toggle_on">HF: TOGGLE_ON</string>
+    <string name="effect_toggle_off">HF: TOGGLE_OFF</string>
+    <string name="effect_gesture_threshold_activate">HF: GESTURE_THRESHOLD_ACTIVATE</string>
+    <string name="effect_gesture_threshold_deactivate">HF: GESTURE_THRESHOLD_DEACTIVATE</string>
+    <string name="effect_drag_start">HF: DRAG_START</string>
+    <string name="effect_segment_tick">HF: SEGMENT_TICK</string>
+    <string name="effect_segment_frequent_tick">HF: SEGMENT_FREQUENT_TICK</string>
+
+    <string name="btn_reset_effects">Сбросить</string>
+    <string name="preview_effect">Прослушать</string>
+    <string name="btn_test">Проверить</string>
+    <string name="btn_open_session">Открыть сессию: %1$d/%2$d</string>
+    <string name="preview_title">Строки</string>
+    <string name="preview_empty">Пока пусто — вставьте текст.</string>
+    <string name="preview_more">… ещё %1$d</string>
+    <string name="btn_start">Запустить</string>
+
+    <string name="toast_text_empty">Сначала вставьте текст</string>
+    <string name="toast_no_vibrator">На этом устройстве нет вибратора</string>
+    <string name="toast_enable_service">Включите службу в «Спец. возможностях» и вернитесь</string>
+    <string name="toast_battery_ok">Экономия батареи уже отключена для приложения</string>
+    <string name="tts_unavailable">Озвучивание недоступно: проверьте движок TextToSpeech в настройках телефона</string>
+    <string name="tts_boundary_start">начало</string>
+    <string name="tts_boundary_end">конец</string>
+
+    <string name="session_position">Строка %1$d из %2$d</string>
+    <string name="session_hint">Vol+ / Vol− — следующая / предыдущая строка.\nУдержание Vol+ — повторить текущую строку.\nVol+ и Vol− одновременно — остановить сессию.\nРаботает при выключенном экране. Кнопки на экране — для проверки без клавиш.</string>
+    <string name="btn_prev">◀</string>
+    <string name="btn_next">▶</string>
+    <string name="btn_replay">Повторить</string>
+    <string name="btn_blackout">Чёрный экран</string>
+    <string name="blackout_hint">Дисплей останется включённым, но чёрным. Не блокируйте телефон кнопкой питания. Выход — Vol+ и Vol− одновременно.</string>
+    <string name="btn_stop">Стоп</string>
+</resources>
